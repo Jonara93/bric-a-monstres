@@ -21,3 +21,7 @@ Pour une mise à jour, installe la nouvelle version par-dessus l'ancienne, sauf 
 - Choisis un donjon **facile**, dont le niveau conseillé convient à ton équipe.
 - Une fois la quête accomplie, tu peux rentrer avec tout, ou continuer au risque de tout perdre.
 - Avant la fin, tu peux sortir te soigner : un donjon se visite trois fois au maximum.
+
+## Nouveautés
+
+Tout ce qui a changé, version par version, est dans le [changelog](CHANGELOG.md).
