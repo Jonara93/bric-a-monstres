@@ -2,6 +2,88 @@
 
 Ce qui change dans le jeu, du plus récent au plus ancien.
 
+## 0.19.0, 2027-01-01
+
+### Ajouté
+
+- Les monstres du joueur parlent, dans une petite bulle : au début du premier combat, quand ils sont blessés, après une victoire, et toujours quand un ami tombe. Chacun des 17 monstres a ses quatre phrases, et ne répète pas la même dans un donjon.
+
+## 0.18.0, 2027-01-01
+
+### Ajouté
+
+- Un carnet, depuis l'écran d'équipe et la carte des donjons, avec une page pour chaque monstre et chaque boss. Jamais vu, c'est une silhouette. Rencontré, il montre son rôle, où il vit et les compétences vues. Battu ou recruté, il montre tout, avec des conseils pour les boss.
+- Un compteur des monstres découverts. Dans une partie déjà commencée, seuls les monstres possédés sont connus.
+
+### Modifié
+
+- Le mur des souvenirs est maintenant un onglet du carnet.
+
+## 0.17.0, 2027-01-01
+
+### Ajouté
+
+- Sur téléphone, l'accueil prévient quand une nouvelle version publique est sortie, et mène à la page pour la télécharger. Sans internet, rien ne change.
+
+## 0.16.0, 2027-01-01
+
+### Ajouté
+
+- Donner un nom à ses monstres, en touchant leur nom sur leur fiche, hors d'un donjon. 12 lettres au maximum. Les ennemis gardent le nom de leur espèce.
+- L'histoire de chaque monstre sur sa fiche : les donjons réussis et les boss battus. Elle commence à zéro pour les monstres déjà là.
+- Un adieu aux monstres perdus dans la fenêtre de défaite, avec leur nom, leur niveau et leur histoire.
+- Le mur des souvenirs, depuis l'écran d'équipe : les 50 monstres perdus avec la plus grande histoire, et où ils sont tombés.
+
+### Modifié
+
+- Sur PC, les lettres W, A, S et D ne déplacent plus la sélection : elles servent à écrire. Les flèches ne changent pas.
+
+## 0.15.1, 2027-01-01
+
+### Modifié
+
+- Rôdeur connaît toujours sa Marque. C'est Lacération qui peut être remplacée.
+- Une-deux et En plein dans le mille coûtent 1 d'énergie au lieu de 2.
+
+## 0.15.0, 2026-12-31
+
+### Ajouté
+
+- Deux monstres de la même espèce ne se ressemblent plus. Chacun garde l'attaque gratuite et la compétence principale de son espèce, et deux autres sont tirées au sort à son arrivée, parmi quatre. Tes monstres actuels gardent les leurs.
+- 20 nouvelles compétences, deux par archétype : Vitamines, Tout ou rien, Pluie d'étoiles, Double rempart et d'autres.
+- Changer une compétence tirée au sort, contre 100 pièces, depuis la fiche du monstre. Les deux qu'il peut recevoir sont montrées avant de payer.
+- Des ennemis moins prévisibles : une compétence tirée au sort en difficile, deux en extrême. Une compétence inhabituelle est signalée sur leur fiche. Les boss ne changent pas.
+
+### Modifié
+
+- L'attaque gratuite et la compétence principale d'un monstre sont toujours les deux premières.
+- En combat, les noms longs des compétences ne passent plus sous leur coût.
+- Un combat interrompu avant cette version recommence à son début.
+
+## 0.14.0, 2026-12-31
+
+### Ajouté
+
+- Un menu de réglages, depuis l'accueil et depuis la fenêtre « Infos » d'un donjon : la vibration, activée ou non, et la version du jeu. Le choix reste sur le téléphone, même avec une nouvelle partie.
+
+## 0.13.0, 2026-12-31
+
+### Ajouté
+
+- Une icône pour chaque archétype, sur les cartes et les fiches des monstres. La forme et la couleur donnent le rôle, le dessin donne l'archétype.
+
+### Modifié
+
+- Le coût d'une compétence est plus clair : un éclair et « 2 énergie » en face de son nom sur les fiches, ou « Gratuit ». En combat, un éclair à côté du chiffre.
+
+- Plus d'événement dans la salle de départ d'un donjon : on voit la carte d'abord. Il est placé plus loin. Un donjon déjà commencé garde sa carte.
+
+### Corrigé
+
+- La fiche d'une recrue débutante n'affiche plus « +0 » en puissance.
+- Au premier lancement, fermer le jeu sur l'écran d'accueil ne fait plus proposer de continuer une partie jamais commencée.
+- Dans la fiche d'un monstre seul dans son équipe ou sa réserve, les flèches pour passer au suivant ne s'affichent plus.
+
 ## 0.12.0, 2026-12-31
 
 ### Ajouté
